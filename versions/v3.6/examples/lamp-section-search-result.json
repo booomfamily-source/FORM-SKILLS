@@ -1,0 +1,59 @@
+{
+  "status": "FEASIBLE_ON_GRID",
+  "grid_points": 459,
+  "objectives": [
+    "maximize diffuser height",
+    "minimize head thickness"
+  ],
+  "pareto": [
+    {
+      "id": "h330-d12",
+      "diffuser_height_mm": 330,
+      "recess_mm": 12,
+      "head_thickness_mm": 53,
+      "reserve_after_clearance_mm": 0.859155
+    },
+    {
+      "id": "h328-d11",
+      "diffuser_height_mm": 328,
+      "recess_mm": 11,
+      "head_thickness_mm": 52,
+      "reserve_after_clearance_mm": 0.084507
+    },
+    {
+      "id": "h319-d10",
+      "diffuser_height_mm": 319,
+      "recess_mm": 10,
+      "head_thickness_mm": 51,
+      "reserve_after_clearance_mm": 0.098592
+    },
+    {
+      "id": "h311-d9",
+      "diffuser_height_mm": 311,
+      "recess_mm": 9,
+      "head_thickness_mm": 50,
+      "reserve_after_clearance_mm": 0.0
+    },
+    {
+      "id": "h302-d8",
+      "diffuser_height_mm": 302,
+      "recess_mm": 8,
+      "head_thickness_mm": 49,
+      "reserve_after_clearance_mm": 0.014085
+    },
+    {
+      "id": "h293-d7",
+      "diffuser_height_mm": 293,
+      "recess_mm": 7,
+      "head_thickness_mm": 48,
+      "reserve_after_clearance_mm": 0.028169
+    },
+    {
+      "id": "h284-d6",
+      "diffuser_height_mm": 284,
+      "recess_mm": 6,
+      "head_thickness_mm": 47,
+      "reserve_after_clearance_mm": 0.042254
+    }
+  ]
+}

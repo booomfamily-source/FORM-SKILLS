@@ -1,0 +1,8 @@
+{
+  "aperture_radius_mm": 32,
+  "fixed_stack_mm": 41,
+  "clearance_mm": 1,
+  "diffuser_height_bounds_mm": [280, 330],
+  "recess_bounds_mm": [4, 12],
+  "eyes_distance_height_mm": [[600, 400], [600, 240]]
+}

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="bg"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Пример: екран в границите</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,sans-serif;background:#f6f3ee;color:#1d1b18;font-size:17px;line-height:1.5}
+header{display:flex;justify-content:space-between;align-items:center;padding:12px 24px}
+nav a{display:inline-flex;align-items:center;min-height:44px;min-width:44px;padding:0 12px;color:#1d1b18;text-decoration:none;font-size:15px}
+main{max-width:720px;margin:0 auto;padding:48px 24px}
+h1{font-size:34px;line-height:1.15;margin:0 0 16px}
+p{margin:0 0 24px}
+#start{display:inline-flex;align-items:center;justify-content:center;min-height:56px;width:100%;max-width:340px;padding:0 28px;border:0;border-radius:12px;background:#1d1b18;color:#f6f3ee;font-size:17px}
+.mark{display:inline-block;width:10px;height:10px;border-radius:50%;background:#b5482a;margin-right:8px}
+small{font-size:15px;color:#5a554d}
+</style></head>
+<body>
+<header><span><i class="mark"></i>Пример</span><nav><a href="#a">Работи</a><a href="#b">Контакт</a></nav></header>
+<main>
+<h1>Една задача на първия екран</h1>
+<p>Този екран е пробен. Има едно водещо действие, два реда навигация и един акцент.</p>
+<button id="start">Започни</button>
+<p><small>Останалото е по-долу и не се състезава с бутона.</small></p>
+</main>
+</body></html>

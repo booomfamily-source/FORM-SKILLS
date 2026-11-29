@@ -1,0 +1,7 @@
+{
+ "page": "screen-good.html",
+ "viewports": [[390, 844], [1440, 900]],
+ "primary": "#start",
+ "accent": "#b5482a",
+ "limits": {"min_target_px": 44, "min_text_px": 12, "min_contrast": 4.5, "max_font_sizes": 4, "max_accent_uses": 1, "max_first_screen_actions": 3, "min_primary_share": 0.01}
+}
